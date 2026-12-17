@@ -1,6 +1,6 @@
-# Nightingale FE 增强版
+# Nightingale FE 开源增强版
 
-基于 [Nightingale FE](https://github.com/n9e/fe) 9.4.0 进行二次开发，增加 Categraf Agent 管理、远程配置管理、模板管理和 Credential 状态展示能力。
+基于 [Nightingale FE](https://github.com/n9e/fe) 9.4.0 进行二次开发(大部分是GPT)，增加 Categraf Agent 管理、远程配置管理、模板管理和 Credential 状态展示能力。
 
 > FE 是独立前端仓库。gRPC 连接和配置推送由 N9E 后端与 Categraf Agent 完成，FE 通过 HTTP API 管理配置并展示管理状态。
 
